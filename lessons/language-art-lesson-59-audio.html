@@ -1,0 +1,321 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Language Art · Lesson 59</title><style>*{box-sizing:border-box}:root{--page-width:980px;--page-gutter:1rem}body{margin:0;background:#f4f3ed;color:#242622;font:16px/1.55 "Noto Sans KR",-apple-system,BlinkMacSystemFont,sans-serif}nav{background:#fdfcf8;border-bottom:1px solid #dedbd0}main{max-width:var(--page-width);margin:1.3rem auto;padding:0 var(--page-gutter)}header,.sheet{padding:1.5rem 2rem;background:#fffefa;border:1px solid #dedbd0}h1,h2,h3{line-height:1.25}h1{margin:.15em 0}h2{margin:0 0 .45em}h3{margin:1.25em 0 .55em}.byline{color:#535b52;margin:.15em 0 .85em}.sheet{margin:1rem 0}.pair{display:grid;grid-template-columns:1fr 1fr;gap:1em}.pair>div{min-width:0}.pair>div+div{border-inline-start:1px solid #ddd9ce;padding-inline-start:1em}.stanza,.question{margin:.8em 0}.verse-number{font:small-caption;color:#58655a;padding-left:.4em;vertical-align:super}.question .pair{padding:.28em 0}.question .pair:first-child{margin-bottom:.25em}.target,small{color:#874832}.target{font-weight:750}table{width:100%;border-collapse:collapse;font-size:.93em}th,td{padding:.42em .55em;border:1px solid #c6c8bc;vertical-align:top}th{background:#edf0e9;text-align:left}td p{margin:.4em 0 0}.plan{table-layout:fixed}.plan th{width:50%}.vocab thead th:first-child,.vocab .group-label{text-align:center}.vocab .group-label{vertical-align:middle;background:transparent}.vocab td{overflow-wrap:anywhere}.vocab-group+.vocab-group tr:first-child>*{border-top:2px solid #a9afa2}.summary p{margin:.35em 0}.answer-block{margin-top:1.4em;border-top:1px solid #c6c8bc}
+@media screen and (max-width:570px){.pair{grid-template-columns:1fr;gap:.25em}.pair>div+div{padding-inline-start:.7em}.sheet,header{padding:1rem}.verse-number{font-size:.7em}}
+@page{size:A4 portrait;margin:14mm 9mm 9mm}
+@media print{body{background:white;font-size:10.5pt;line-height:1.32}nav{display:none}main{width:184mm;max-width:100%;height:auto;margin:0 auto;padding:0}header,.sheet{border:0;padding:0;margin:0;background:white}.sheet+.sheet{break-before:page}main>.original+.sheet{break-before:auto}h1{font-size:20pt}h2{font-size:16pt}h3{font-size:12pt;break-after:avoid}.byline{margin-block:.2em .55em}.stanza,.question,.pair,tr{break-inside:avoid}thead{display:table-header-group}.vocab-group{break-inside:avoid}.answer-block p{break-inside:avoid}th{background:transparent}.verse-number{font-size:8pt}.vocab{font-size:9pt}.vocab td,.vocab th{padding:.3em .45em}}
+.glossary-pairs .pair{padding:.22em 0}
+.glossary-pairs [lang="ko"]{font-size:15.5px}
+@media print{.glossary-pairs [lang="ko"]{font-size:10pt}}
+
+.print-options{display:grid;grid-template-columns:repeat(2,minmax(0,10rem));justify-content:space-between;gap:.75rem;max-width:var(--page-width);margin:0 auto;padding:.8rem var(--page-gutter)}
+.print-options :is(select,button){width:100%;height:2.65rem;margin:0;padding:0 .55rem;background:white;border:1px solid #8d9b8f;border-radius:.4rem;color:#263d32;font:inherit;cursor:pointer}
+.original-work{margin-top:1.3rem}.original>.original-work{margin-top:0}.original-work p{margin:.38em 0}
+.original-work .stanza p{margin:0}
+.original-work .word-heading,.original-work .question-prompt{margin-top:.85em}
+.original-work .cell-paragraph{display:block;margin-top:.28em}
+.original-work .question-option{padding-inline-start:.7em}
+.original-work .shared-heading,.original-work .word-heading,.original-work .question-prompt{break-after:avoid}
+.paragraph-number{display:inline-block;margin-inline-end:.35em;color:#60645f;font: .72em/1.1 -apple-system,BlinkMacSystemFont,sans-serif;font-variant-numeric:tabular-nums;vertical-align:baseline}
+#footnotes .pair>[lang="ko"]>p[id]{scroll-margin-top:1rem}
+body:is([data-print-mode="combined"],[data-print-mode="study"]) .original{display:none}
+body[data-print-mode="study"] main>.sheet:not(.original,[data-keep-english]) .pair{grid-template-columns:1fr}
+body[data-print-mode="study"] main>.sheet:not(.original,[data-keep-english]) .pair>[lang="en"]{display:none}
+body[data-print-mode="study"] main>.sheet:not(.original,[data-keep-english]) .pair>[lang="ko"]{border:0;padding-inline-start:0}
+body[data-print-mode="original"] main>.sheet:not(.original){display:none}
+@media print{
+ body[data-print-mode="original"] .original{break-before:auto}
+ .original-work{margin-top:.8em}
+}
+.original-work img{display:block;max-width:100%;height:auto;margin:1em auto}
+.original-work .table-scroll{overflow:auto}
+.original-work :is(.footnote-entry,.footnote-ref a){scroll-margin-top:1rem}
+.original-work .footnote-entry:target{background:#fff2cb}
+.original-work .footnote-number{font-weight:bold}
+.original-work .notes-heading{margin-top:1.2em}
+@media print{.original-work .footnote-return{display:none}.original-work img{max-height:235mm;object-fit:contain;break-inside:avoid}}
+
+.study-illustration{margin:.7em auto;text-align:center}
+.study-illustration img{max-width:100%;height:auto}
+@media print{
+  .study-illustration{break-inside:avoid}
+  .study-illustration img{max-height:48mm;object-fit:contain}
+  body[data-print-images="economy"] .original-work img{max-width:min(100%,125mm);max-height:85mm;object-fit:contain}
+  body[data-print-images="omit"] :is(.original-work img,.original-illustration,.study-illustration){display:none}
+}
+
+.section-heading{display:flex;justify-content:space-between;align-items:flex-start;gap:.65rem}
+.read-aloud{flex:none;text-align:right}
+.read-aloud button{background:white;border:1px solid #8d9b8f;border-radius:.4rem;color:#263d32;font:inherit;font-size:.83rem;padding:.35em .6em;white-space:nowrap;cursor:pointer}
+.read-aloud button[aria-pressed="true"]{background:#e8eee8}
+.read-aloud [role="status"]:not(:empty){display:block;max-width:9rem;font-size:.8rem}
+.speech-target{cursor:pointer}.speech-target.is-reading{background:#ffe782}
+@media print{.section-heading{display:block}.read-aloud{display:none}.speech-target.is-reading{background:transparent}}
+
+.print-options.has-images{grid-template-columns:minmax(0,10rem) minmax(0,10rem) minmax(0,10rem)}
+@media screen and (max-width:540px){
+ .print-options.has-images{grid-template-columns:repeat(2,minmax(0,10rem))}
+ .print-options.has-images #print-images{grid-area:2/1}
+}
+</style></head><body data-print-mode="combined" data-print-images="economy"><nav aria-label="학습지 메뉴"><form class="print-options" onsubmit="window.print();return false">
+<select id="view-mode" aria-label="학습지 보기" onchange="document.body.dataset.printMode=this.value;window.scrollTo(0,0)">
+<option value="combined">원본 + 번역</option>
+<option value="original">교재 원본만</option>
+<option value="study">번역 학습지만</option>
+</select>
+<button type="submit">인쇄 / PDF 저장</button>
+</form></nav><main><header id="study-lesson"><h1>Language Art · Lesson 59</h1><p class="byline">‘Walking Away’ (1956) · ‘Mother, any distance’ (1993)</p></header><section class="sheet original" id="original-lesson"><section class="original-work" lang="en">
+<h2 id="original-60-walking-away-1956">59-1. ‘Walking Away’ (1956)</h2>
+<p class="word-heading"><strong>‘Walking Away’ (1956) by Cecil Day-Lewis (1904-1972)</strong></p>
+<div class="stanza"><p class="verse-line">It is eighteen years ago, almost to the day –</p><p class="verse-line">A sunny day with leaves just turning,</p><p class="verse-line">The touch-lines new-ruled – since I watched you play</p><p class="verse-line">Your first game of football, then, like a satellite</p><p class="verse-line">Wrenched from its orbit, go drifting away<span class="verse-number">5</span></p></div>
+<div class="stanza"><p class="verse-line">Behind a scatter of boys. I can see</p><p class="verse-line">You walking away from me towards the school</p><p class="verse-line">With the pathos of a half-fledged thing set free</p><p class="verse-line">Into a wilderness, the gait of one</p><p class="verse-line">Who finds no path where the path should be.<span class="verse-number">10</span></p></div>
+<div class="stanza"><p class="verse-line">That hesitant figure, eddying away</p><p class="verse-line">Like a winged seed loosened from its parent stem,</p><p class="verse-line">Has something I never quite grasp to convey</p><p class="verse-line">About nature’s give-and-take – the small, the scorching</p><p class="verse-line">Ordeals which fire one’s irresolute clay.<span class="verse-number">15</span></p></div>
+<div class="stanza"><p class="verse-line">I have had worse partings, but none that so</p><p class="verse-line">Gnaws at my mind still. Perhaps it is roughly</p><p class="verse-line">Saying what God alone could perfectly show –</p><p class="verse-line">How selfhood begins with a walking away,</p><p class="verse-line">And love is proved in the letting go.<span class="verse-number">20</span></p></div>
+
+<p class="word-heading study-heading"><strong>Glossary</strong></p>
+<p>‘half-fledged’ - halfway to being able to fly (a ‘fledgling’ is a young bird which has just learned to fly)</p>
+<p>‘gait’ - way of walking</p>
+<p>‘eddying’ - moving in a circular way</p>
+<p>‘irresolute’ - undecided / uncertain</p>
+<p class="word-heading study-heading"><strong>Summary</strong></p>
+<p>The poet meditates on a powerful memory that has haunted him, of when he first watched his son play football. After the match, he watched him walking away with his friends towards the school, and he sensed that his son was leaving behind his father and setting out into the world. He concludes that love must involve giving the loved one freedom - letting them go.</p>
+<p>Day-Lewis dedicated this poem to his son Sean, making clear that it is based upon personal experience.</p>
+<p class="word-heading study-heading"><strong>Questions on ‘Walking Away’ (1956) by Cecil Day-Lewis (1904-1972)</strong></p>
+<p class="question-prompt">1. When his son walks away from him, the poet mainly feels:</p>
+<p class="question-option">A. Happy about his son’s increasing independence.</p>
+<p class="question-option">B. Anxious about letting his son go.</p>
+<p class="question-option">C. Ready to allow his son to stretch his wings.</p>
+<p class="question-option">D. Confused about why his son is going away.</p>
+<p class="question-prompt">2. The simile of a ‘winged seed’ suggests that:</p>
+<p class="question-option">A. The father is getting old and is preparing for death.</p>
+<p class="question-option">B. The son wants to get as far away from the father as he can.</p>
+<p class="question-option">C. The son needs space in order to thrive.</p>
+<p class="question-option">D. The son is definitely ready to fly away from the family nest.</p>
+</section><section class="original-work" lang="en">
+<h2 id="original-61-mother-any-distance-1993">59-2. ‘Mother, any distance’ (1993)</h2>
+<p class="word-heading"><strong>‘Mother, any distance’ (1993) by Simon Armitage (born 1963)</strong></p>
+<div class="stanza"><p class="verse-line">Mother, any distance greater than a single span</p><p class="verse-line">requires a second pair of hands.</p><p class="verse-line">You come to help me measure windows, pelmets, doors,</p><p class="verse-line">the acres of the walls, the prairies of the floors.</p></div>
+<div class="stanza"><p class="verse-line">You at the zero-end, me with the spool of tape, recording<span class="verse-number">5</span></p><p class="verse-line">length, reporting metres, centimetres back to base, then leaving</p><p class="verse-line">up the stairs, the line still feeding out, unreeling</p><p class="verse-line">years between us. Anchor. Kite.</p></div>
+<div class="stanza"><p class="verse-line">I space-walk through the empty bedrooms, climb</p><p class="verse-line">the ladder to the loft, to breaking point, where something<span class="verse-number">10</span></p><p class="verse-line">has to give;</p><p class="verse-line">two floors below your fingertips still pinch</p><p class="verse-line">the last one-hundredth of an inch ... I reach</p><p class="verse-line">towards a hatch that opens on an endless sky</p><p class="verse-line">to fall or fly.<span class="verse-number">15</span></p></div>
+
+<p class="word-heading study-heading"><strong>Glossary</strong></p>
+<p>‘pelmet’ - a curtain-holder above a window</p>
+<p>‘prairies’ - large open spaces</p>
+<p>‘zero-end’ - the beginning of the measuring tape</p>
+<p>‘spool’ - the part of the tape that unrolls as you move further away from the beginning</p>
+<p class="word-heading study-heading"><strong>Summary</strong></p>
+<p>The speaker describes the process of measuring an empty house with his mother. The house is presumably one he has bought for himself. The speaker gets further and further away from his mother as he ascends to the top of the house, but she still clings on to the other end of the measuring tape.</p>
+<p class="word-heading study-heading"><strong>Questions on ‘Mother, any distance’ (1993) by Simon Armitage (born 1963)</strong></p>
+<p class="question-prompt">1. The poet measures an empty house with his mother, which suggests that:</p>
+<p class="question-option">A. He is reluctant to leave his parents’ house.</p>
+<p class="question-option">B. He is not competent at measuring distances by himself.</p>
+<p class="question-option">C. He depends very much upon his mother.</p>
+<p class="question-option">D. He is halfway to leaving home, but not quite there yet.</p>
+<p class="question-prompt">2. The mother keeps hold of her end of the measuring tape, suggesting that:</p>
+<p class="question-option">A. She is determined to make sure that the measurements are accurate.</p>
+<p class="question-option">B. She is determined to keep in touch with her son.</p>
+<p class="question-option">C. Her son wants to remain attached to his mother.</p>
+<p class="question-option">D. She is a very stubborn person.</p>
+<h3 id="original-shared-61" class="shared-heading study-heading">공동 글쓰기 과제 · 59회차</h3>
+<p class="word-heading study-heading"><strong>Fiction Writing</strong></p>
+<p>Write a story about someone who leaves home.</p>
+<p>You could use this structure:</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="자료 표"><table><thead><tr><th><strong>Paragraph</strong></th><th><strong>Suggested Vocabulary</strong></th></tr></thead><tbody>
+<tr><td><strong>Paragraph One: </strong>A hope for the future<span class="cell-paragraph"></span>I was looking forward so much to the day when I would leave for college.</td><td>independence, freedom, rules, choices</td></tr>
+<tr><td><strong>Paragraph Two: </strong>A plan for success<span class="cell-paragraph"></span>I had everything planned out for my new life.</td><td>accommodation, friends, studies, activities</td></tr>
+<tr><td><strong>Paragraph Three: </strong>A triumph<span class="cell-paragraph"></span>My first week at college was so exciting.</td><td>new friends, knowledge, lectures, discovery</td></tr>
+<tr><td><strong>Paragraph Four</strong>: A setback<span class="cell-paragraph"></span>But it wasn’t long before I realised that it would not all be plain sailing.</td><td>illness, loneliness, appreciation, love, care, security</td></tr>
+<tr><td><strong>Paragraph Five</strong>: A struggle<span class="cell-paragraph"></span>I lay in bed with a fever, but I didn’t want to call home.</td><td>humiliating, surrender, helpless, help, kind, loving</td></tr>
+<tr><td><strong>Paragraph Six</strong>: Conclusion - happy or tragic<span class="cell-paragraph"></span>I had learned an important lesson about independence.</td><td>parents, gratitude, help, support</td></tr>
+</tbody></table></div></section></section><section class="sheet" id="poem-1"><h2>59-1. ‘Walking Away’ (1956)</h2><p class="byline">Cecil Day-Lewis</p><h3>Original Text and Korean Translation</h3><div class="stanza"><div class="pair"><div lang="en">It is eighteen years ago, almost to the day –<br>A sunny day with leaves just turning,<br>The touch-lines new-ruled – since I watched you play<br>Your first game of football, then, like a satellite<br>Wrenched from its orbit, go drifting away<span class="verse-number">5</span></div><div lang="ko">거의 날짜까지 꼭 맞아떨어지는 18년 전의 일이다 —<br>나뭇잎이 막 물들기 시작한 어느 맑은 날,<br>경기장 옆줄을 새로 그은 날 — 나는 네가<br>첫 축구 경기를 치르고, 그러고는 마치<br>궤도에서 잡아 뜯긴 위성처럼 떠가는 것을 보았다.</div></div></div><div class="stanza"><div class="pair"><div lang="en">Behind a scatter of boys. I can see<br>You walking away from me towards the school<br>With the pathos of a half-fledged thing set free<br>Into a wilderness, the gait of one<br>Who finds no path where the path should be.<span class="verse-number">10</span></div><div lang="ko">뿔뿔이 흩어진 아이들 뒤에서. 지금도 보인다,<br>네가 나를 떠나 학교 쪽으로 걸어가는 모습이.<br>날개가 채 자라기도 전에 풀려난 새처럼 애처롭게<br>황야로 나아가며, 길이 있어야 할 곳에서<br>길을 찾지 못하는 이의 걸음걸이로.</div></div></div><div class="stanza"><div class="pair"><div lang="en">That hesitant figure, eddying away<br>Like a winged seed loosened from its parent stem,<br>Has something I never quite grasp to convey<br>About nature’s give-and-take – the small, the scorching<br>Ordeals which fire one’s irresolute clay.<span class="verse-number">15</span></div><div lang="ko">머뭇거리며 빙빙 돌아 멀어지는 그 모습,<br>어미 줄기에서 떨어져 나온 날개 달린 씨앗 같은 모습에는<br>내가 미처 다 알아차려 말로 옮길 수 없는 무엇이 있다.<br>자연이 주고받는 방식에 관해 — 우리의 여린 진흙을<br>단단하게 굽는 작지만 뜨거운 시련들에 관해.</div></div></div><div class="stanza"><div class="pair"><div lang="en">I have had worse partings, but none that so<br>Gnaws at my mind still. Perhaps it is roughly<br>Saying what God alone could perfectly show –<br>How selfhood begins with a walking away,<br>And love is proved in the letting go.<span class="verse-number">20</span></div><div lang="ko">더 힘든 이별도 겪었지만, 그토록 오래<br>내 마음을 갉아먹는 이별은 없었다. 어쩌면 그 장면은<br>오직 신만이 온전히 보여 줄 수 있는 것을 어렴풋이 말해 준다 —<br>한 사람이 자기 자신이 되는 일은 떠나가는 데서 시작되고,<br>사랑은 놓아주는 데서 증명된다는 것을.</div></div></div><h3>Glossary</h3><div class="glossary-pairs"><div class="pair"><div lang="en">‘half-fledged’ - halfway to being able to fly (a ‘fledgling’ is a young bird which has just learned to fly)</div><div lang="ko">날개가 덜 자란 — 아직 제대로 날 수 없는 상태. ‘fledgling’은 이제 막 나는 법을 배운 어린 새를 뜻한다.</div></div><div class="pair"><div lang="en">‘gait’ - way of walking</div><div lang="ko">걸음걸이 — 걷는 방식.</div></div><div class="pair"><div lang="en">‘eddying’ - moving in a circular way</div><div lang="ko">빙빙 돌며 움직이는 — 원을 그리듯 움직이는 모습.</div></div><div class="pair"><div lang="en">‘irresolute’ - undecided / uncertain</div><div lang="ko">마음을 정하지 못하는 — 결정을 내리지 못하거나 확신이 없는 상태.</div></div></div><h3>Summary</h3><div class="pair summary"><div lang="en"><p>The poet meditates on a powerful memory that has haunted him, of when he first watched his son play football. After the match, he watched him walking away with his friends towards the school, and he sensed that his son was leaving behind his father and setting out into the world. He concludes that love must involve giving the loved one freedom - letting them go.</p><p>Day-Lewis dedicated this poem to his son Sean, making clear that it is based upon personal experience.</p></div><div lang="ko"><p>시인은 아들이 축구하는 모습을 처음 보았던 때를 떠올리며, 줄곧 마음을 떠나지 않았던 그 강렬한 기억을 곱씹는다. 경기가 끝난 뒤, 그는 아들이 친구들과 함께 학교 쪽으로 걸어가는 모습을 지켜보았다. 그러면서 아들이 아버지를 뒤로하고 세상으로 나아가고 있음을 느꼈다. 그는 사랑이란 사랑하는 사람에게 자유를 주는 것, 곧 그를 놓아주는 일을 포함해야 한다고 결론짓는다.</p><p>데이루이스는 이 시를 아들 숀에게 바쳤다. 이로써 이 시가 자신의 경험에 바탕을 두고 있음을 분명히 했다.</p></div></div></section><section class="sheet" id="questions-1"><h2>59-1. ‘Walking Away’ (1956) — Questions</h2><div class="question"><div class="pair"><div lang="en"><strong>1. When his son walks away from him, the poet mainly feels:</strong></div><div lang="ko"><strong>1. 아들이 자신을 떠나 걸어갈 때, 시인이 주로 느끼는 감정은?</strong></div></div><div class="pair"><div lang="en">A. Happy about his son’s increasing independence.</div><div lang="ko">A. 아들의 독립심이 커져 기쁘다.</div></div><div class="pair"><div lang="en">B. Anxious about letting his son go.</div><div lang="ko">B. 아들을 놓아주는 일이 불안하다.</div></div><div class="pair"><div lang="en">C. Ready to allow his son to stretch his wings.</div><div lang="ko">C. 아들이 자기 날개를 펼치도록 할 준비가 되어 있다.</div></div><div class="pair"><div lang="en">D. Confused about why his son is going away.</div><div lang="ko">D. 아들이 왜 떠나는지 몰라 혼란스럽다.</div></div></div><div class="question"><div class="pair"><div lang="en"><strong>2. The simile of a ‘winged seed’ suggests that:</strong></div><div lang="ko"><strong>2. ‘날개 달린 씨앗’이라는 직유가 암시하는 것은?</strong></div></div><div class="pair"><div lang="en">A. The father is getting old and is preparing for death.</div><div lang="ko">A. 아버지는 늙어 가며 죽음을 준비한다.</div></div><div class="pair"><div lang="en">B. The son wants to get as far away from the father as he can.</div><div lang="ko">B. 아들은 아버지에게서 최대한 멀어지고 싶어 한다.</div></div><div class="pair"><div lang="en">C. The son needs space in order to thrive.</div><div lang="ko">C. 아들이 잘 자라려면 자신만의 공간이 필요하다.</div></div><div class="pair"><div lang="en">D. The son is definitely ready to fly away from the family nest.</div><div lang="ko">D. 아들은 집을 떠날 준비가 분명히 되어 있다.</div></div></div><div class="answer-block" id="answers"><h3>Answers and Evidence</h3><p class="byline">본문에 근거한 풀이</p><p><strong>1. B</strong> · 아들이 홀로 걸어가는 모습은 어리고 애처롭게 그려지며, 그 기억은 오랜 시간이 지나도 아버지의 마음을 갉아먹습니다(6–10행, 16–17행).</p>
+<p><strong>2. C</strong> · 어미 줄기에서 떨어진 씨앗은 자기 자리에서 자라기 위해 멀어집니다. 마지막 두 행에도 떠남과 놓아줌이 성장에 연결됩니다(12행, 19–20행).</p></div></section><section class="sheet" id="poem-2"><h2>59-2. ‘Mother, any distance’ (1993)</h2><p class="byline">Simon Armitage</p><h3>Original Text and Korean Translation</h3><div class="stanza"><div class="pair"><div lang="en">Mother, any distance greater than a single span<br>requires a second pair of hands.<br>You come to help me measure windows, pelmets, doors,<br>the acres of the walls, the prairies of the floors.</div><div lang="ko">어머니, 한 뼘보다 긴 거리를 재려면<br>한 사람의 손이 더 필요해요.<br>창문이며 커튼 가리개며 문을 재도록 어머니가 도우러 오시죠,<br>몇 에이커나 될 듯한 벽과 대초원처럼 펼쳐진 바닥도요.</div></div></div><div class="stanza"><div class="pair"><div lang="en">You at the zero-end, me with the spool of tape, recording<span class="verse-number">5</span><br>length, reporting metres, centimetres back to base, then leaving<br>up the stairs, the line still feeding out, unreeling<br>years between us. Anchor. Kite.</div><div lang="ko">어머니는 눈금 0이 있는 끝에, 저는 줄자 통을 들고 기록해요,<br>길이를, 미터와 센티미터를 본부에 보고하고는 떠나요,<br>계단 위로, 줄이 계속 풀려 나오고, 풀어내면서<br>우리 사이의 세월을. 닻. 연.</div></div></div><div class="stanza"><div class="pair"><div lang="en">I space-walk through the empty bedrooms, climb<br>the ladder to the loft, to breaking point, where something<span class="verse-number">10</span><br>has to give;<br>two floors below your fingertips still pinch<br>the last one-hundredth of an inch ... I reach<br>towards a hatch that opens on an endless sky<br>to fall or fly.<span class="verse-number">15</span></div><div lang="ko">빈 침실들을 우주 유영하듯 지나, 올라가요,<br>사다리를 타고 다락으로, 무언가가 더는<br>버틸 수 없는 한계까지요.<br>두 층 아래에서 어머니의 손끝은 아직도 꼭 쥐고 있죠,<br>마지막 100분의 1인치를 … 저는 손을 뻗어요,<br>끝없는 하늘로 열리는 다락문을 향해,<br>떨어지거나 날아오르려고.</div></div></div><h3>Glossary</h3><div class="glossary-pairs"><div class="pair"><div lang="en">‘pelmet’ - a curtain-holder above a window</div><div lang="ko">커튼 레일 가리개 — 창문 위에 있는 커튼 걸이 덮개.</div></div><div class="pair"><div lang="en">‘prairies’ - large open spaces</div><div lang="ko">대초원 — 넓게 트인 공간.</div></div><div class="pair"><div lang="en">‘zero-end’ - the beginning of the measuring tape</div><div lang="ko">눈금 0이 있는 끝 — 줄자가 시작되는 쪽.</div></div><div class="pair"><div lang="en">‘spool’ - the part of the tape that unrolls as you move further away from the beginning</div><div lang="ko">줄이 감긴 통 — 시작점에서 멀어질수록 줄이 풀려 나오는 부분.</div></div></div><h3>Summary</h3><div class="pair summary"><div lang="en"><p>The speaker describes the process of measuring an empty house with his mother. The house is presumably one he has bought for himself. The speaker gets further and further away from his mother as he ascends to the top of the house, but she still clings on to the other end of the measuring tape.</p></div><div lang="ko"><p>화자는 어머니와 함께 빈집의 치수를 재는 과정을 묘사한다. 아마도 자신이 살려고 직접 산 집인 듯하다. 화자가 집 꼭대기까지 올라가면서 어머니에게서 점점 멀어지지만, 어머니는 여전히 줄자의 반대쪽 끝을 꼭 붙들고 있다.</p></div></div></section><section class="sheet" id="questions-2"><h2>59-2. ‘Mother, any distance’ (1993) — Questions</h2><div class="question"><div class="pair"><div lang="en"><strong>1. The poet measures an empty house with his mother, which suggests that:</strong></div><div lang="ko"><strong>1. 시인이 어머니와 빈집을 재는 모습은 무엇을 암시하는가?</strong></div></div><div class="pair"><div lang="en">A. He is reluctant to leave his parents’ house.</div><div lang="ko">A. 그는 부모님 집을 떠나기 싫어한다.</div></div><div class="pair"><div lang="en">B. He is not competent at measuring distances by himself.</div><div lang="ko">B. 그는 혼자 거리를 재는 능력이 부족하다.</div></div><div class="pair"><div lang="en">C. He depends very much upon his mother.</div><div lang="ko">C. 그는 어머니에게 크게 의존한다.</div></div><div class="pair"><div lang="en">D. He is halfway to leaving home, but not quite there yet.</div><div lang="ko">D. 그는 집을 떠나는 과정에 있지만 아직 완전히 떠나지는 않았다.</div></div></div><div class="question"><div class="pair"><div lang="en"><strong>2. The mother keeps hold of her end of the measuring tape, suggesting that:</strong></div><div lang="ko"><strong>2. 어머니가 줄자 끝을 놓지 않는 모습은 무엇을 암시하는가?</strong></div></div><div class="pair"><div lang="en">A. She is determined to make sure that the measurements are accurate.</div><div lang="ko">A. 어머니는 반드시 정확하게 재고 싶어 한다.</div></div><div class="pair"><div lang="en">B. She is determined to keep in touch with her son.</div><div lang="ko">B. 어머니는 아들과 계속 관계를 이어 가고 싶어 한다.</div></div><div class="pair"><div lang="en">C. Her son wants to remain attached to his mother.</div><div lang="ko">C. 아들은 어머니와 계속 연결되어 있고 싶어 한다.</div></div><div class="pair"><div lang="en">D. She is a very stubborn person.</div><div lang="ko">D. 어머니는 매우 고집스러운 사람이다.</div></div></div><div class="answer-block" id="answers-2"><h3>Answers and Evidence</h3><p class="byline">본문에 근거한 풀이</p><p><strong>1. D</strong> · 화자는 자기 공간으로 올라가지만 줄자의 반대편은 여전히 어머니가 잡고 있습니다. 독립이 진행 중인 모습입니다(5–8행, 12–15행).</p>
+<p><strong>2. B</strong> · 어머니의 손끝이 마지막 눈금까지 붙들고 있는 모습은 거리가 벌어져도 관계를 이어 가려는 마음을 보여 줍니다(12–13행).</p></div></section><section class="sheet" id="writing" data-keep-english><h2>Shared Fiction Writing</h2><p lang="en"><strong>Write a story about someone who leaves home.</strong></p><p>집을 떠나는 사람에 관한 이야기를 써 보세요.</p><p lang="en">You could use this structure:</p><h3>Bilingual Plan</h3><table class="plan"><thead><tr><th scope="col">Paragraph</th><th scope="col">Suggested Vocabulary</th></tr></thead><tbody><tr><td><strong><strong>Paragraph One: </strong>A hope for the future</strong><br><small lang="ko">미래에 대한 기대</small><p>I was looking forward so much to the day when I would leave for college. <small lang="ko">대학에 가려고 집을 떠날 날을 나는 정말 손꼽아 기다렸다.</small></p></td><td><strong>independence</strong> <small lang="ko">독립</small><br><strong>freedom</strong> <small lang="ko">자유</small><br><strong>rules</strong> <small lang="ko">규칙</small><br><strong>choices</strong> <small lang="ko">선택</small></td></tr><tr><td><strong><strong>Paragraph Two: </strong>A plan for success</strong><br><small lang="ko">성공을 위한 계획</small><p>I had everything planned out for my new life. <small lang="ko">나는 새 생활을 위해 모든 계획을 세워 두었다.</small></p></td><td><strong>accommodation</strong> <small lang="ko">숙소</small><br><strong>friends</strong> <small lang="ko">친구</small><br><strong>studies</strong> <small lang="ko">공부</small><br><strong>activities</strong> <small lang="ko">활동</small></td></tr><tr><td><strong><strong>Paragraph Three: </strong>A triumph</strong><br><small lang="ko">첫 성취</small><p>My first week at college was so exciting. <small lang="ko">대학에서의 첫 주는 정말 신났다.</small></p></td><td><strong>new friends</strong> <small lang="ko">새 친구들</small><br><strong>knowledge</strong> <small lang="ko">지식</small><br><strong>lectures</strong> <small lang="ko">강의</small><br><strong>discovery</strong> <small lang="ko">발견</small></td></tr><tr><td><strong><strong>Paragraph Four</strong>: A setback</strong><br><small lang="ko">뜻밖의 어려움</small><p>But it wasn’t long before I realised that it would not all be plain sailing. <small lang="ko">그러나 모든 일이 순탄하지는 않다는 것을 깨닫기까지 오래 걸리지 않았다.</small></p></td><td><strong>illness</strong> <small lang="ko">몸이 아픈 일</small><br><strong>loneliness</strong> <small lang="ko">외로움</small><br><strong>appreciation</strong> <small lang="ko">고마움</small><br><strong>love</strong> <small lang="ko">사랑</small><br><strong>care</strong> <small lang="ko">보살핌</small><br><strong>security</strong> <small lang="ko">안정감</small></td></tr><tr><td><strong><strong>Paragraph Five</strong>: A struggle</strong><br><small lang="ko">어려움과 맞서기</small><p>I lay in bed with a fever, but I didn’t want to call home. <small lang="ko">나는 열이 나서 침대에 누워 있었지만 집에 전화하고 싶지는 않았다.</small></p></td><td><strong>humiliating</strong> <small lang="ko">자존심이 상하는</small><br><strong>surrender</strong> <small lang="ko">포기</small><br><strong>helpless</strong> <small lang="ko">속수무책인</small><br><strong>help</strong> <small lang="ko">도움</small><br><strong>kind</strong> <small lang="ko">친절한</small><br><strong>loving</strong> <small lang="ko">다정한</small></td></tr><tr><td><strong><strong>Paragraph Six</strong>: Conclusion - happy or tragic</strong><br><small lang="ko">결말 — 행복하거나 비극적으로</small><p>I had learned an important lesson about independence. <small lang="ko">나는 독립에 관해 중요한 교훈을 얻었다.</small></p></td><td><strong>parents</strong> <small lang="ko">부모님</small><br><strong>gratitude</strong> <small lang="ko">감사</small><br><strong>help</strong> <small lang="ko">도움</small><br><strong>support</strong> <small lang="ko">지지</small></td></tr></tbody></table></section><section class="sheet" id="vocabulary"><h2>Vocabulary and Usage</h2><p class="byline">G = Glossary</p><table class="vocab"><thead><tr><th scope="col">문단</th><th scope="col">Vocabulary</th><th scope="col">Easy English Meaning</th><th scope="col">Usage</th></tr></thead><tbody class="vocab-group"><tr><th class="group-label" scope="rowgroup" rowspan="4">1</th><td><strong>independence</strong><br><small lang="ko">독립</small></td><td>living on your own</td><td>enjoy my <strong>independence</strong></td></tr><tr><td><strong>freedom</strong><br><small lang="ko">자유</small></td><td>being free to choose</td><td>more <strong>freedom</strong></td></tr><tr><td><strong>rules</strong><br><small lang="ko">규칙</small></td><td>things you must follow</td><td>follow the <strong>rules</strong></td></tr><tr><td><strong>choices</strong><br><small lang="ko">선택</small></td><td>decisions you make</td><td>make my own <strong>choices</strong></td></tr></tbody><tbody class="vocab-group"><tr><th class="group-label" scope="rowgroup" rowspan="4">2</th><td><strong>accommodation</strong><br><small lang="ko">숙소</small></td><td>a place to stay</td><td>find <strong>accommodation</strong></td></tr><tr><td><strong>friends</strong><br><small lang="ko">친구</small></td><td>people you know well</td><td>make <strong>friends</strong></td></tr><tr><td><strong>studies</strong><br><small lang="ko">공부</small></td><td>work done to learn</td><td>focus on my <strong>studies</strong></td></tr><tr><td><strong>activities</strong><br><small lang="ko">활동</small></td><td>things you do</td><td>join college <strong>activities</strong></td></tr></tbody><tbody class="vocab-group"><tr><th class="group-label" scope="rowgroup" rowspan="4">3</th><td><strong>new friends</strong><br><small lang="ko">새 친구들</small></td><td>people you recently befriended</td><td>meet <strong>new friends</strong></td></tr><tr><td><strong>knowledge</strong><br><small lang="ko">지식</small></td><td>things you know</td><td>share our <strong>knowledge</strong></td></tr><tr><td><strong>lectures</strong><br><small lang="ko">강의</small></td><td>talks that teach</td><td>attend <strong>lectures</strong></td></tr><tr><td><strong>discovery</strong><br><small lang="ko">발견</small></td><td>finding something new</td><td>an exciting <strong>discovery</strong></td></tr></tbody><tbody class="vocab-group"><tr><th class="group-label" scope="rowgroup" rowspan="6">4</th><td><strong>illness</strong><br><small lang="ko">몸이 아픈 일</small></td><td>being unwell</td><td>recover from an <strong>illness</strong></td></tr><tr><td><strong>loneliness</strong><br><small lang="ko">외로움</small></td><td>feeling alone</td><td>feel the <strong>loneliness</strong></td></tr><tr><td><strong>appreciation</strong><br><small lang="ko">고마움</small></td><td>recognising what matters</td><td>show my <strong>appreciation</strong></td></tr><tr><td><strong>love</strong><br><small lang="ko">사랑</small></td><td>deep affection</td><td>feel their <strong>love</strong></td></tr><tr><td><strong>care</strong><br><small lang="ko">보살핌</small></td><td>looking after someone</td><td>receive good <strong>care</strong></td></tr><tr><td><strong>security</strong><br><small lang="ko">안정감</small></td><td>a feeling of safety</td><td>a sense of <strong>security</strong></td></tr></tbody><tbody class="vocab-group"><tr><th class="group-label" scope="rowgroup" rowspan="6">5</th><td><strong>humiliating</strong><br><small lang="ko">자존심이 상하는</small></td><td>making you feel ashamed</td><td>feel <strong>humiliating</strong></td></tr><tr><td><strong>surrender</strong><br><small lang="ko">포기</small></td><td>giving up a struggle</td><td>a sign of <strong>surrender</strong></td></tr><tr><td><strong>helpless</strong><br><small lang="ko">속수무책인</small></td><td>unable to manage alone</td><td>feel <strong>helpless</strong></td></tr><tr><td><strong>help</strong><br><small lang="ko">도움</small></td><td>something that assists you</td><td>ask for <strong>help</strong></td></tr><tr><td><strong>kind</strong><br><small lang="ko">친절한</small></td><td>ready to help</td><td>a <strong>kind</strong> neighbour</td></tr><tr><td><strong>loving</strong><br><small lang="ko">다정한</small></td><td>showing deep affection</td><td>a <strong>loving</strong> family</td></tr></tbody><tbody class="vocab-group"><tr><th class="group-label" scope="rowgroup" rowspan="4">6</th><td><strong>parents</strong><br><small lang="ko">부모님</small></td><td>your mother and father</td><td>call my <strong>parents</strong></td></tr><tr><td><strong>gratitude</strong><br><small lang="ko">감사</small></td><td>a feeling of thankfulness</td><td>express my <strong>gratitude</strong></td></tr><tr><td><strong>help</strong><br><small lang="ko">도움</small></td><td>something that assists you</td><td>accept their <strong>help</strong></td></tr><tr><td><strong>support</strong><br><small lang="ko">지지</small></td><td>care or encouragement</td><td>give steady <strong>support</strong></td></tr></tbody><tbody class="vocab-group"><tr><th class="group-label" scope="rowgroup" rowspan="8"><abbr title="Glossary">G</abbr></th><td><strong>half-fledged</strong><br><small lang="ko">날개가 덜 자란</small></td><td>not fully feathered yet</td><td>a <strong>half-fledged</strong> chick in the nest</td></tr><tr><td><strong>gait</strong><br><small lang="ko">걸음걸이</small></td><td>the way someone moves on foot</td><td>recognise him by his <strong>gait</strong></td></tr><tr><td><strong>eddying</strong><br><small lang="ko">빙빙 돌며 움직이는</small></td><td>swirling as it moves</td><td>dust <strong>eddying</strong> around our feet</td></tr><tr><td><strong>irresolute</strong><br><small lang="ko">결단을 내리지 못하는</small></td><td>hesitant about what to do</td><td>stand <strong>irresolute</strong> at the gate</td></tr><tr><td><strong>pelmet</strong><br><small lang="ko">커튼 레일 가리개</small></td><td>a strip that hides the curtain rail</td><td>fit a <strong>pelmet</strong> over the curtains</td></tr><tr><td><strong>prairies</strong><br><small lang="ko">대초원</small></td><td>vast stretches of grassy land</td><td>ride across the <strong>prairies</strong></td></tr><tr><td><strong>zero-end</strong><br><small lang="ko">눈금 0이 있는 끝</small></td><td>the tip where the scale starts at zero</td><td>line up the <strong>zero-end</strong> with the wall</td></tr><tr><td><strong>spool</strong><br><small lang="ko">줄이 감긴 통</small></td><td>the reel that the tape winds around</td><td>wind the tape back onto its <strong>spool</strong></td></tr></tbody></table></section><section class="sheet" id="story" data-keep-english><h2>Easy Story — A Call Home</h2><p class="byline">학습용 예시 · 집에 건 전화</p><div class="pair"><div lang="en"><p>I was looking forward so much to the day when I would leave for college. I wanted <strong class="target">independence</strong> and the <strong class="target">freedom</strong> to make my own <strong class="target">choices</strong>. I was tired of Mum’s <strong class="target">rules</strong> about when to switch off the kitchen light.</p></div><div lang="ko"><p>대학에 가려고 집을 떠날 날을 나는 정말 손꼽아 기다렸다. 나는 <strong class="target">독립</strong>하고 내 <strong class="target">선택</strong>을 직접 내릴 <strong class="target">자유</strong>를 원했다. 주방 불을 언제 꺼야 하는지 정해 둔 엄마의 <strong class="target">규칙</strong>이 지겨웠다.</p></div></div><div class="pair"><div lang="en"><p>I had everything planned out for my new life. I found <strong class="target">accommodation</strong> near the college and made a timetable for my <strong class="target">studies</strong>. I marked the <strong class="target">activities</strong> I wanted to try and promised my old <strong class="target">friends</strong> I would send photos.</p></div><div lang="ko"><p>나는 새 생활을 위해 모든 계획을 세워 두었다. 대학 근처에 <strong class="target">숙소</strong>를 구하고 <strong class="target">공부</strong> 시간표를 짰다. 해 보고 싶은 <strong class="target">활동</strong>에 표시하고, 오랜 <strong class="target">친구</strong>들에게 사진을 보내겠다고 약속했다.</p></div></div><div class="pair"><div lang="en"><p>My first week at college was so exciting. I made <strong class="target">new friends</strong> at the gardening club. One of them, Maya, lent me her notes from the <strong class="target">lectures</strong> I had missed. My best <strong class="target">discovery</strong> was that sharing <strong class="target">knowledge</strong> made even a difficult topic easier.</p></div><div lang="ko"><p>대학에서의 첫 주는 정말 신났다. 원예 동아리에서 <strong class="target">새 친구들</strong>을 사귀었다. 그중 마야가 내가 놓친 <strong class="target">강의</strong>의 필기를 빌려주었다. 가장 기뻤던 <strong class="target">발견</strong>은 <strong class="target">지식</strong>을 나누면 어려운 주제도 더 쉽게 이해할 수 있다는 것이었다.</p></div></div><div class="pair"><div lang="en"><p>But it wasn’t long before I realised that it would not all be plain sailing. A sudden <strong class="target">illness</strong> kept me in my room. In the silence, <strong class="target">loneliness</strong> crept in. I felt a new <strong class="target">appreciation</strong> for the <strong class="target">love</strong> and <strong class="target">care</strong> I had taken for granted at home, and for the <strong class="target">security</strong> of hearing someone in the next room.</p></div><div lang="ko"><p>그러나 모든 일이 순탄하지는 않다는 것을 깨닫기까지 오래 걸리지 않았다. 갑자기 <strong class="target">몸이 아파</strong> 방에만 있어야 했다. 조용한 방에 <strong class="target">외로움</strong>이 스며들었다. 집에서 당연하게 여겼던 <strong class="target">사랑</strong>과 <strong class="target">보살핌</strong>, 그리고 옆방에 누군가 있다는 <strong class="target">안정감</strong>이 새삼 <strong class="target">고마웠다</strong>.</p></div></div><div class="pair"><div lang="en"><p>I lay in bed with a fever, but I didn’t want to call home. I felt <strong class="target">helpless</strong>, but asking for <strong class="target">help</strong> still seemed <strong class="target">humiliating</strong>, almost like <strong class="target">surrender</strong>. Then someone knocked on my door. It was <strong class="target">kind</strong> of Maya to bring me soup. Her visit gave me the courage to call my <strong class="target">loving</strong> family.</p></div><div lang="ko"><p>나는 열이 나서 침대에 누워 있었지만 집에 전화하고 싶지는 않았다. 나는 <strong class="target">속수무책</strong>이었지만 <strong class="target">도움</strong>을 청하는 건 여전히 <strong class="target">자존심이 상했고</strong>, 거의 <strong class="target">포기</strong>하는 것처럼 느껴졌다. 그때 누군가 방문을 두드렸다. 마야가 <strong class="target">친절하게도</strong> 수프를 가져다준 것이었다. 그 덕에 <strong class="target">다정한</strong> 가족에게 전화할 용기가 났다.</p></div></div><div class="pair"><div lang="en"><p>I had learned an important lesson about independence. When I recovered, I called my <strong class="target">parents</strong> again and told them how much <strong class="target">gratitude</strong> I felt. I could accept <strong class="target">help</strong> and still make my own decisions. The next week Maya was ill, so I offered her the same <strong class="target">support</strong> she had given me.</p></div><div lang="ko"><p>나는 독립에 관해 중요한 교훈을 얻었다. 몸이 나아진 뒤 <strong class="target">부모님</strong>께 다시 전화해 얼마나 <strong class="target">감사한지</strong> 말씀드렸다. <strong class="target">도움</strong>을 받아도 내 결정은 내가 내릴 수 있었다. 다음 주 마야가 아팠을 때, 나도 마야가 내 곁을 지켜 주었던 것처럼 마야의 <strong class="target">곁을 지켜 주었다</strong>.</p></div></div></section></main><script>(() => {
+
+  function paragraphText(paragraph) {
+    const copy = paragraph.cloneNode(true);
+    copy.querySelectorAll('.footnote-ref,.paragraph-number').forEach(node => node.remove());
+    return copy.textContent.replace(/\s+/g, ' ').trim();
+  }
+
+  function numberAlignedParagraphs() {
+    const originals = [...document.querySelectorAll('.original-work p')];
+    let cursor = 0;
+    let number = 0;
+    for (const pair of document.querySelectorAll('[data-number-paragraphs] .pair')) {
+      const english = pair.querySelector(':scope > [lang="en"] > p');
+      const korean = pair.querySelector(':scope > [lang="ko"] > p');
+      if (!english || !korean || english.matches('.word-heading')) continue;
+      const text = paragraphText(english);
+      if (!text) continue;
+      const index = originals.findIndex((paragraph, position) => (
+        position >= cursor && paragraphText(paragraph) === text
+      ));
+      if (index < 0) continue;
+      cursor = index + 1;
+      number += 1;
+      for (const paragraph of [originals[index], english, korean]) {
+        if (paragraph.querySelector('.paragraph-number')) continue;
+        const label = document.createElement('span');
+        label.className = 'paragraph-number';
+        label.textContent = String(number);
+        paragraph.prepend(label);
+      }
+    }
+  }
+
+  numberAlignedParagraphs();
+
+  const synth = window.speechSynthesis;
+  if (!synth || !window.SpeechSynthesisUtterance) return;
+
+  const skip = '[lang|="ko"], .paragraph-number, .verse-number, .footnote-ref, .footnote-number, .footnote-return, .read-aloud, .group-label';
+  const hangul = /[\u1100-\u11ff\u3130-\u318f\ua960-\ua97f\uac00-\ud7ff]+/g;
+  const segmenter = typeof Intl.Segmenter === 'function'
+    ? new Intl.Segmenter('en', { granularity: 'sentence' }) : null;
+  const actions = new WeakMap();
+  let active = null;
+
+  function highlight(entry) {
+    active.highlighted?.targets.forEach(target => target.classList.remove('is-reading'));
+    active.highlighted = entry;
+    entry?.targets.forEach(target => target.classList.add('is-reading'));
+  }
+
+  function stop() {
+    if (!active) return;
+    highlight(null);
+    active.button.setAttribute('aria-pressed', 'false');
+    active = null;
+    synth.cancel();
+  }
+
+  function excluded(element) {
+    const match = element.closest(skip);
+    return Boolean(match?.closest('main'));
+  }
+
+  function prepare(block) {
+    if (excluded(block) || block.matches('td p, th p')) return [];
+    if (block.matches('.pair > [lang="en"]') && block.querySelector('p, td, th')) return [];
+    const walker = document.createTreeWalker(block, NodeFilter.SHOW_TEXT | NodeFilter.SHOW_ELEMENT);
+    const parts = [];
+    let text = '';
+    for (let node = walker.nextNode(); node; node = walker.nextNode()) {
+      if (node.nodeType === Node.ELEMENT_NODE) {
+        if (!excluded(node) && node.matches('br, p, .cell-paragraph')) text += '\n';
+        continue;
+      }
+      if (excluded(node.parentElement)) continue;
+      const start = text.length;
+      text += node.data;
+      parts.push({ node, start, end: text.length });
+    }
+    const sentences = segmenter
+      ? [...segmenter.segment(text)]
+      : [...text.matchAll(/[^\n]+/g)].map(match => ({ segment: match[0], index: match.index }));
+    const entries = [];
+    for (const { segment, index } of sentences.reverse()) {
+      const spoken = segment.replace(hangul, ' ').replace(/\s+/g, ' ').trim();
+      if (!/[a-z]/i.test(spoken)) continue;
+      const start = index + segment.length - segment.trimStart().length;
+      const end = index + segment.trimEnd().length;
+      const targets = [];
+      for (const part of parts) {
+        const from = Math.max(start, part.start);
+        const to = Math.min(end, part.end);
+        if (from >= to) continue;
+        const length = to - from;
+        const node = part.node.splitText(from - part.start);
+        if (length < node.length) node.splitText(length);
+        const target = document.createElement('span');
+        target.className = 'speech-target';
+        node.replaceWith(target);
+        target.append(node);
+        targets.push(target);
+      }
+      if (!targets.length) continue;
+      targets[0].tabIndex = 0;
+      targets[0].setAttribute('role', 'button');
+      targets[0].setAttribute('aria-label', spoken);
+      entries.unshift({ spoken, targets });
+    }
+    return entries;
+  }
+
+  function play(button, status, queue, start) {
+    stop();
+    status.textContent = '';
+    const run = { button, highlighted: null, utterance: null };
+    active = run;
+    button.setAttribute('aria-pressed', 'true');
+
+    function read(index) {
+      if (active !== run) return;
+      if (index === queue.length) {
+        stop();
+        return;
+      }
+      const entry = queue[index];
+      const utterance = new SpeechSynthesisUtterance(entry.spoken);
+      run.utterance = utterance;
+      utterance.lang = 'en-US';
+      highlight(entry);
+      utterance.onend = () => read(index + 1);
+      const onError = () => {
+        if (active !== run) return;
+        stop();
+        status.textContent = '영어 음성을 재생할 수 없습니다.';
+      };
+      utterance.onerror = onError;
+      try {
+        synth.speak(utterance);
+      } catch {
+        onError();
+      }
+    }
+    if (synth.paused) synth.resume();
+    read(start);
+  }
+
+  for (const section of document.querySelectorAll('main > .sheet:not(.original), .original > .original-work')) {
+    const heading = section.querySelector('h2');
+    if (!heading) continue;
+    const queue = [...section.querySelectorAll('h2, h3, p, td, th, .pair > [lang="en"]')].flatMap(prepare);
+    if (!queue.length) continue;
+    const bar = document.createElement('div');
+    bar.className = 'section-heading';
+    const controls = document.createElement('div');
+    controls.className = 'read-aloud';
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.textContent = '▶ Play';
+    button.setAttribute('aria-label', 'Play ' + heading.textContent.trim());
+    button.setAttribute('aria-pressed', 'false');
+    const status = document.createElement('span');
+    status.setAttribute('role', 'status');
+    actions.set(button, () => active?.button === button ? stop() : play(button, status, queue, 0));
+    queue.forEach((entry, index) => {
+      entry.targets.forEach(target => actions.set(target, () => {
+        if (active?.highlighted === entry) stop();
+        else play(button, status, queue, index);
+      }));
+    });
+    controls.append(button, status);
+    heading.before(bar);
+    bar.append(heading, controls);
+  }
+
+  document.addEventListener('click', event => {
+    const action = actions.get(event.target.closest('.speech-target, .read-aloud button'));
+    if (action) action();
+    else stop();
+  });
+
+  document.addEventListener('keydown', event => {
+    if (!event.target.matches('.speech-target[tabindex]') || !['Enter', ' '].includes(event.key)) return;
+    event.preventDefault();
+    if (!event.repeat) event.target.click();
+  });
+
+  document.querySelector('#view-mode')?.addEventListener('change', stop);
+  window.addEventListener('pagehide', stop);
+})();
+</script></body></html>
